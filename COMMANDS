@@ -1,0 +1,46 @@
+Here is the exact terminal syntax you can copy and paste directly into a **How to Build and Run** section in your `README.md`.
+
+### How to Build and Run
+
+**Prerequisites:**
+
+* A C++ compiler that supports C++20 (e.g., GCC/MinGW on Windows, or Clang on Mac).
+* Python 3.x installed on your system.
+
+**1. Navigate to the project directory:**
+Open your terminal and ensure you are in the root folder of the project.
+
+```bash
+cd path/to/RapidSeek_Fixed
+
+```
+
+**2. Generate test data (Optional):**
+If your `TestDocs` folder is empty, run the Python generator to create sample `.txt` files for the engine to index.
+
+```bash
+python generate_docs.py
+
+```
+
+**3. Compile the C++ Search Engine:**
+Compile the backend from the `src` folder and output the executable into the root directory.
+
+```bash
+# For Windows
+g++ -std=c++20 src/main.cpp -o rapidseek
+
+# For Mac/Linux
+g++ -std=c++20 src/main.cpp -o rapidseek
+
+```
+
+**4. Launch the Application:**
+Run the Python GUI. It will automatically detect the compiled executable, launch it in the background, and open the search window.
+
+```bash
+python gui.py
+
+```
+
+*(Note: If the `python` command does not work on your system, try `python3 gui.py` or `py gui.py`).*

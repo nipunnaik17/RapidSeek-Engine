@@ -1,0 +1,1 @@
+Linux is an open-source operating system kernel. It is the backbone of most cloud computing infrastructure.

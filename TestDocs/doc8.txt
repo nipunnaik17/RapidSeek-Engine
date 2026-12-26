@@ -1,0 +1,1 @@
+Cloud computing platforms like AWS and Azure allow developers to deploy scalable virtual machines and network storage.

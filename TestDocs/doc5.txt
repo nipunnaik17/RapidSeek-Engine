@@ -1,0 +1,1 @@
+Relational database systems like PostgreSQL use SQL. They rely on primary keys and foreign keys for data integrity.

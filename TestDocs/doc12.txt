@@ -1,0 +1,1 @@
+System design requires balancing latency, throughput, and consistency. C++ is often chosen when high-performance is critical.

@@ -1,0 +1,1 @@
+Python is easier to write than C++, but C++ has better execution latency. Python is used heavily in AI.
